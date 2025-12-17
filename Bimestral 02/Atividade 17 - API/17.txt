@@ -1,0 +1,11 @@
+Crie uma API com as rotas:
+
+/ → retorna “API de Exemplo com FastAPI”.
+
+/dobro/{numero} → retorna o dobro do número informado.
+
+/produto/ (POST) → recebe nome e preço e retorna o valor com 10% de desconto.
+
+/cadastro/ (POST) cadastrar no arquivo nome do produto e preço 
+
+Fazer com FASTAPI

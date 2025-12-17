@@ -1,0 +1,41 @@
+Faça um programa que gere uma série de tarefas aleatórias a serem realizadas por um usuário ao longo de uma semana. A cada tarefa, o programa verifica o tempo que o usuário leva para completá-la e calcula o tempo total gasto ao longo da semana, além de gerar um relatório estatístico que inclui a média de tempo gasto por tarefa, a maior e a menor duração, utilizando funções dos módulos datetime, random e math.
+
+
+
+tarefas = [ 
+
+ "Ler um capítulo de livro",
+ "Fazer exercício físico",
+ "Estudar um novo tópico",
+ "Cozinhar uma refeição",
+ "Meditar por 30 minutos",
+ "Organizar a casa",
+ "Assistir a um documentário" 
+
+]
+
+
+
+.......................................................................
+
+Saída:
+
+Iniciando a tarefa: 'Organizar a casa' em 14:32:46
+
+Tempo estimado: 54 minutos...
+
+Tarefa 'Organizar a casa' concluída em 15:22:46
+
+
+
+..............................................................................
+
+Iniciando a tarefa: 'Fazer exercício físico' em 14:32:40
+
+Tempo estimado: 49 minutos...
+
+Tarefa 'Fazer exercício físico' concluída em 15:21:40
+
+
+
+.................................................................................

@@ -1,0 +1,9 @@
+Monte um cadastro simples de pessoas com nome, idade, altura , estudante e hobbies:
+
+nome    string
+idade     int
+altura     float
+estudante True
+hobbies :   list [ 'futebol', 'musica', 'programação']
+
+Use  while para cadastrar vários alunos e mostrar no final. Para sair Aperte "N"

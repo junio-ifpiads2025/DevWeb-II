@@ -1,0 +1,16 @@
+Crie uma classe chamada ContaBancaria com os atributos:
+
+titular
+
+saldo (inicie com 0)
+
+E os métodos:
+
+depositar(valor)
+
+sacar(valor)
+
+ver_saldo()
+
+
+Não permita que o saldo fique negativo.

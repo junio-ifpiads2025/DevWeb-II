@@ -1,0 +1,9 @@
+1 Primeiro configurar o mysql: 
+
+https://www.notion.so/Aula-01_01-Django-2bd24604f8b680c69d17ec54d83bd6cc
+
+
+
+2 Depois fazer as views:
+
+https://www.notion.so/Django-1-0-Aula-02-d9603c4aca374c9e8caa191e06c0fc7c

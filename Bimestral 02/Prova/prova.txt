@@ -1,0 +1,26 @@
+O site representa um jogo chamado “Jogo de Palavras”, onde o jogador deve criar palavras que comecem com cada letra de uma palavra principal (exemplo: “MUSICA”). A interface mostra o progresso e a pontuação, incentivando o jogador a exercitar a mente.
+
+As palavras em de um Array de Palavras:
+
+
+
+Com base nessa ideia, desenvolva um programa em Python que simule esse jogo no terminal.
+
+Seu programa deve:
+
+Gerar uma palavra principal (ex: “MUSICA”).
+
+Para cada letra dessa palavra, pedir ao usuário que digite uma palavra que comece com essa letra.
+
+Verificar se a palavra digitada realmente começa com a letra correta.
+
+A cada resposta certa, somar 20 pontos à pontuação.
+
+Ao final, mostrar:
+
+Quantas respostas foram corretas;
+
+A pontuação final;
+
+E uma mensagem motivacional, como “Parabéns! Continue treinando seu vocabulário!”.
+

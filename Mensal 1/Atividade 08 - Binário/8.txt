@@ -1,0 +1,8 @@
+Gere 1 byte em binário e mostre o valor em decimal do número gerado.
+
+
+Ex: 
+
+Gerado:   01010111
+
+Decimal:  87

@@ -1,0 +1,10 @@
+Cenário
+Criaremos um sistema que simula uma lista de alunos com notas geradas aleatoriamente e, com base na média, classifica os alunos em "Aprovado" ou "Reprovado". O sistema também registra a data de avaliação.
+
+Passo a Passo
+Crie o dicionário base com os dados dos alunos.
+Transforme Dicionário em Json
+Use o random para gerar as notas.
+Calcule a média com math.
+Registre a data da avaliação usando datetime.
+Classifique os alunos com base na média.

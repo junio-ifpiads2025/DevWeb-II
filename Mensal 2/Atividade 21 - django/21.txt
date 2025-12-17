@@ -1,0 +1,24 @@
+Descrição da Atividade: “Meu Site Django”
+Nesta atividade prática, o aluno deverá demonstrar domínio sobre os conceitos fundamentais do framework Django, construindo um pequeno site funcional composto por múltiplas páginas e utilizando corretamente os recursos de URLs, views, templates e comandos do Django Template Language (DTL).
+
+O projeto proposto, chamado “Meu Site Django”, deverá conter três páginas principais:
+
+Página Inicial: exibe uma lista dinâmica de nomes utilizando o comando {% for %};
+
+Página Sobre: apresenta informações sobre o projeto e a equipe;
+
+Página Contato: contém um formulário simples ilustrativo para envio de mensagens.
+
+O aluno deverá aplicar os seguintes conhecimentos:
+
+Configuração inicial do projeto e do aplicativo Django, registrando corretamente o app no arquivo settings.py;
+
+Organização das rotas (URLs) para cada página, garantindo a navegação entre elas;
+
+Criação de templates HTML reutilizando um layout base (base.html), com o uso dos blocos {% block %} e herança de templates ({% extends %});
+
+Renderização de variáveis no template, utilizando dados enviados pelas views (context);
+
+Uso dos comandos de controle do Django Template Language, como {% for %}, {% if %}, {% include %}, e {% url %} para links dinâmicos entre páginas.
+
+

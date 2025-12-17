@@ -1,0 +1,38 @@
+Sistema de agendamento:
+
+O usuário informa nome, idade, data e horário.
+
+Os dados ficam armazenados em um dicionário.
+
+Depois são salvos em um arquivo de texto.
+
+E o programa consegue ler os atendimentos já agendados.
+
+...........................................................
+Inputs:
+
+  nome = input("Digite o nome do paciente: ")
+
+    idade = input("Digite a idade do paciente: ")
+
+    data = input("Digite a data do atendimento (dd/mm/aaaa): ")
+
+    horario = input("Digite o horário do atendimento (hh:mm): ")
+
+
+
+Menu:
+
+
+
+    print("\n=== Sistema de Agendamento - Psicóloga ===")
+
+    print("1. Agendar novo atendimento")
+
+    print("2. Mostrar atendimentos agendados")
+
+    print("3. Sair")
+
+
+
+

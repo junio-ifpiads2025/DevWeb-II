@@ -1,0 +1,28 @@
+Desenvolver um aplicativo web interativo em Python com Streamlit, que consome dados de uma API de clima e apresenta informações de forma visual e dinâmica.
+
+
+
+urls:
+
+https://geocoding-api.open-meteo.com/v1/search?name={cidade}
+
+pega latitude e longitude:
+
+
+
+Temperatura:
+
+https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
+            "&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FBahia"
+
+.................
+
+
+
+
+
+api.open-meteo.com/v1/forecast?latitude=-2.90472&longitude=-41.77667&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FBahia
+
+
+URL_GEOCODING_API = "https://geocoding-api.open-meteo.com/v1/search"
+URL_TEMPERATURE_API = "https://api.open-meteo.com/v1/forecast"

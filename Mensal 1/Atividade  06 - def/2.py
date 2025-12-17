@@ -1,0 +1,1 @@
+"""2.  Escreva uma função chamada contar_pares que receba um número n como parâmetro e retorne a quantidade de números pares de 0 até n"""
